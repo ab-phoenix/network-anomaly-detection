@@ -548,8 +548,8 @@ All fields are optional — missing values default to 0 or safe category default
 | 📊 Tableau Dashboard | [Tableau Public link](https://public.tableau.com/app/profile/abhishek.mohata/viz/Networkanomalydetection_17765221830870/NetworkAnomalyDetectionDashboard#2) |
 | 📝 Technical Blog | [Medium](https://medium.com/@abhishek.mohata12/catching-network-intruders-with-machine-learning-a-complete-end-to-end-guide-f567ea4983c1) |
 | 📦 Dataset | [Google Drive](https://drive.google.com/file/d/1AlZak8gC27ntWFR0-ZJ0tMxVWFac-XPf/view) |
+| 🎬 Demo Video | [Video Link](https://drive.google.com/file/d/1eEi1GSvoTBZUhqRhAvLnMQU2C_jTqwPd/view?usp=sharing) |
 <!-- | 🌐 Deployed API | *Deployment URL (Render / Railway / EC2)* | -->
-<!-- | 🎬 Demo Video | *Loom link* | -->
 
 ---
 
